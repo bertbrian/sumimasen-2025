@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
         <WhatsAppSide />
         <Header />
         <main>
-          {/* <FirstPopUp /> */}
+          <FirstPopUp />
           {children}
           <Analytics />
         </main>

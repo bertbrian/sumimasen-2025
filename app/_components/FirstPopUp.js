@@ -5,6 +5,7 @@ import { XMarkIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import warning from "@/public/firstPopUp/warning.jpg";
+import promo from "@/public/firstPopUp/valentine-promo.jpeg";
 
 const MODAL_EXPIRE_MINUTES = 2;
 
@@ -46,31 +47,19 @@ export default function FirstTimeModal() {
           </div>
           <Description as="div">
             <span className="flex justify-center pb-2 text-center text-3xl font-semibold uppercase">
-              attention !!!
+              Valentine Promo
             </span>
-            <p className="text-center">
-              our instagram just <b>got hacked</b>
-            </p>
-            <p className="text-center">
-              but don&apos;t worry, we&apos;re still on process to recover
-            </p>
 
             <div className="flex items-center justify-center">
               <Image
-                src={warning}
-                width={300}
-                height={300}
+                src={promo}
+                width={600}
+                height={600}
                 priority
-                alt="warning image"
-                className="m-2 mx-auto w-48 rounded-lg md:my-4"
+                alt="valentine promo"
+                className="m-2 mx-auto w-full rounded-lg md:my-4"
               />
             </div>
-            <p className="text-justify">
-              <b>don&apos;t respond</b> any links / messages from our instagram
-              for now 🙏
-            </p>
-            <p className="mt-2 md:mt-4">Thank you,</p>
-            <p>Yuta</p>
           </Description>
         </DialogPanel>
       </div>
