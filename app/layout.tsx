@@ -4,6 +4,7 @@ import "./globals.css";
 import WhatsAppSide from "@/app/components/ui/WhatsappSide";
 import Footer from "./components/shared/footer";
 import Header from "./components/shared/header";
+import FirstPopUp from "./components/FirstPopup";
 import { cn } from "@/lib/utils";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
@@ -59,7 +60,10 @@ export default function RootLayout({
     >
       <body className="grid min-h-screen grid-rows-[auto_1fr_auto] overflow-x-hidden font-sans antialiased">
         <Header />
-        <main>{children}</main>
+        <main>
+          {/* <FirstPopUp /> */}
+          {children}
+        </main>
         <Footer />
         <WhatsAppSide />
       </body>
