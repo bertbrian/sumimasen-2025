@@ -7,6 +7,7 @@ export default function WhatsAppSide() {
     <Link href={WhatsappHref} target="_blank" rel="noopener noreferrer">
       <div className="fixed right-0 bottom-[20dvh] z-50 inline-flex rounded-s-md bg-violet-700 p-3">
         <Image
+          unoptimized
           src={WAIcon}
           width={20}
           height={20}

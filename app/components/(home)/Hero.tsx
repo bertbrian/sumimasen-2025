@@ -10,6 +10,7 @@ export default function Hero() {
       <div className="mx-auto flex max-w-7xl flex-col md:mt-8 md:mb-10 md:flex-row md:justify-around md:p-6">
         <div>
           <Image
+            unoptimized
             src={logoText}
             alt="logo-text"
             width={500}

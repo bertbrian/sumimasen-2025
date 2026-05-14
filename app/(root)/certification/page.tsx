@@ -9,7 +9,7 @@ export const metadata = {
 export default function Page() {
   return (
     <section id="features" className="pt-4 lg:pt-12">
-      <h3 className="text-center text-4xl font-semibold pb-12 lg:text-6xl lg:pb-24">
+      <h3 className="pb-12 text-center text-4xl font-semibold lg:pb-24 lg:text-6xl">
         Certification
       </h3>
       {/*<!-- Features Container -->*/}
@@ -34,6 +34,7 @@ export default function Page() {
       </div>
       {/*<!-- Image -->*/}
       <Image
+        unoptimized
         width={400}
         height={400}
         quality={80}

@@ -30,6 +30,7 @@ export default function EmblaCarousel() {
           <div className="embla__slide -z-10 cursor-pointer">
             <Modal variant="ultrasafe">
               <Image
+                unoptimized
                 src={ultrasafe}
                 width={400}
                 height={400}
@@ -42,6 +43,7 @@ export default function EmblaCarousel() {
           <div className="embla__slide cursor-pointer">
             <Modal variant="ultrathin">
               <Image
+                unoptimized
                 src={ultrathinBox}
                 width={400}
                 height={400}
@@ -55,6 +57,7 @@ export default function EmblaCarousel() {
           <div className="embla__slide cursor-pointer">
             <Modal variant="delay">
               <Image
+                unoptimized
                 src={delayBox}
                 width={400}
                 height={400}
@@ -67,6 +70,7 @@ export default function EmblaCarousel() {
           <div className="embla__slide cursor-pointer">
             <Modal variant="cool">
               <Image
+                unoptimized
                 src={coolBox}
                 width={400}
                 height={400}
@@ -79,6 +83,7 @@ export default function EmblaCarousel() {
           <div className="embla__slide cursor-pointer">
             <Modal variant="dotted">
               <Image
+                unoptimized
                 src={dottedBox}
                 width={400}
                 height={400}

@@ -8,6 +8,7 @@ export default function MasonryGridGallery() {
       {photos.map((item) => (
         <div key={item.index}>
           <Image
+            unoptimized
             className="h-auto max-w-full rounded-lg object-cover object-center"
             src={item.src}
             width={900}

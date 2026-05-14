@@ -12,6 +12,7 @@ export default function Partner() {
         <div className="flex items-center justify-center space-x-2">
           <Link href="https://g.co/kgs/JQrH4wJ">
             <Image
+              unoptimized
               src={trisaktiImg}
               alt="trisakti logo"
               width={96}
@@ -21,6 +22,7 @@ export default function Partner() {
           </Link>
           <Link href="https://share.google/3YvN0rA4Dgly1Bu0f">
             <Image
+              unoptimized
               src={nesFarmaImg}
               alt="Apotek Nes Farma"
               width={85}
@@ -30,6 +32,7 @@ export default function Partner() {
           </Link>
           <Link href="https://favo.id/collections/sumimasen">
             <Image
+              unoptimized
               src={favoLogo}
               alt="Favo"
               width={100}

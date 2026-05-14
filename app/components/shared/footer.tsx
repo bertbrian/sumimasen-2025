@@ -18,6 +18,7 @@ export default function Footer() {
               rel="noopener noreferrer"
             >
               <Image
+                unoptimized
                 src={icon.src}
                 width={20}
                 height={20}

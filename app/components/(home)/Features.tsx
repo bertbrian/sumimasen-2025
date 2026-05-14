@@ -12,6 +12,7 @@ export default function Features() {
           <div className="item-container">
             <div className="mb-6 flex h-24 items-center justify-center">
               <Image
+                unoptimized
                 src={extrasafeImg}
                 alt="extra safe"
                 className="size-full"
@@ -22,14 +23,24 @@ export default function Features() {
 
           <div className="item-container">
             <div className="mb-6 flex h-24 items-center justify-center">
-              <Image src={certifiedImg} alt="certified" className="size-full" />
+              <Image
+                src={certifiedImg}
+                alt="certified"
+                className="size-full"
+                unoptimized
+              />
             </div>
             <h3 className="feature-desc">ISO & AKL Certified</h3>
           </div>
 
           <div className="item-container">
             <div className="mb-6 flex h-24 items-center justify-center">
-              <Image src={naturalImg} alt="natural" className="size-full" />
+              <Image
+                src={naturalImg}
+                alt="natural"
+                className="size-full"
+                unoptimized
+              />
             </div>
             <h3 className="feature-desc">Natural Latex Color</h3>
           </div>

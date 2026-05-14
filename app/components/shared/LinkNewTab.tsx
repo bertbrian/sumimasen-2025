@@ -21,6 +21,7 @@ export default function LinkNewTab({
         className="rounded-md py-4 transition hover:bg-slate-400/20"
       >
         <Image
+          unoptimized
           src={icon}
           alt={icon}
           width={100}

@@ -45,32 +45,7 @@ export default async function Navigation() {
             <span>{link.name}</span>
           </Link>
         ))}
-        {/* {session?.user?.image ? (
-        <Link
-          href="./account"
-          className="flex items-center gap-2 tracking-widest hover:text-blue-300"
-        >
-          <Image
-            className="size-8 rounded-full"
-            src={session.user.image}
-            alt={session.user.name}
-            width={80}
-            height={80}
-            referrerPolicy="no-referrer"
-          />
-          <span>{session.user.name}</span>
-        </Link>
-      ) : (
-        <Link
-          href="./account"
-          className="hidden tracking-widest hover:text-blue-300"
-        >
-          Account
-        </Link>
-      )} */}
-        {/* {!session?.user && (
-        
-      )} */}
+
         <Link
           href="https://wa.me/+6285179686686?text=Hai%20sumin%2C%20saya%20tertarik%20menjadi%20Reseller%2C%20apa%20saja%20syaratnya%3F%3F"
           target="_blank"

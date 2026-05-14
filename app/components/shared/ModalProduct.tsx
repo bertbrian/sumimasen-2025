@@ -11,6 +11,7 @@ export default function ModalProduct({ variant }: { variant: Variant }) {
       {/* Pre load images */}
       {Object.values(productLinks).map((item) => (
         <Image
+          unoptimized
           key={item.url}
           src={item.url}
           alt=""
@@ -37,6 +38,7 @@ export default function ModalProduct({ variant }: { variant: Variant }) {
       </Description>
       <div className="mx-auto max-w-sm overflow-hidden rounded-2xl bg-red-200 py-3 select-none">
         <Image
+          unoptimized
           src={productLinks[variant].url}
           alt={variant}
           priority
