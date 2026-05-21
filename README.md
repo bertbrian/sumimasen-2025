@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
@@ -38,3 +39,20 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 # This is me trying new things :D
 
 ## please be good 2025
+=======
+# sumimasen.id | Official Brand Website 🛡️
+
+[![Next.js 16](https://img.shields.io/badge/Framework-Next.js%2016-black?logo=next.js)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-blue?logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
+
+The official digital home for **Sumimasen**, a premium sexual wellness brand. This repository contains the frontend and brand experience for sumimasen.id, designed to provide a discreet, high-performance, and secure shopping experience.
+
+## 🛠 Tech Stack
+
+- **Core:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS / Framer Motion (for smooth, premium animations)
+- **Icons:** Lucide React
+- **SEO:** Optimized metadata for regional (Indonesia) and international reach.
+>>>>>>> cf75637c9a6ce51d2b4e45de34f3d20bd8a307ef
