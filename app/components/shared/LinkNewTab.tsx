@@ -13,23 +13,21 @@ export default function LinkNewTab({
   children: React.ReactNode; // Allows strings, elements, or arrays of elements
 }) {
   return (
-    <Link href={href} passHref>
-      <a
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={onClick}
-        className="rounded-md py-4 transition hover:bg-slate-400/20"
-      >
-        <Image
-          unoptimized
-          src={icon}
-          alt={icon}
-          width={100}
-          height={100}
-          className="mx-auto aspect-square"
-        />
-        <span className="p-4">{children}</span>
-      </a>
+    <Link
+      href={href}
+      rel="noopener noreferrer"
+      onClick={onClick}
+      className="rounded-md py-4 transition hover:bg-slate-400/20"
+    >
+      <Image
+        unoptimized
+        src={icon}
+        alt={icon}
+        width={100}
+        height={100}
+        className="mx-auto aspect-square"
+      />
+      <span className="p-4">{children}</span>
     </Link>
   );
 }

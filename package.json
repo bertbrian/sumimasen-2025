@@ -1,46 +1,11 @@
 {
-<<<<<<< HEAD
-  "name": "sumimasen-2025",
-=======
   "name": "sumimasen-2026",
->>>>>>> cf75637c9a6ce51d2b4e45de34f3d20bd8a307ef
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-<<<<<<< HEAD
-    "lint": "next lint"
-  },
-  "dependencies": {
-    "@headlessui/react": "^2.2.0",
-    "@heroicons/react": "^2.2.0",
-    "@supabase/supabase-js": "^2.48.1",
-    "@vercel/analytics": "^1.6.1",
-    "date-fns": "^4.1.0",
-    "embla-carousel-autoplay": "^8.5.2",
-    "embla-carousel-react": "^8.5.2",
-    "framer-motion": "^12.0.6",
-    "hamburger-react": "^2.5.2",
-    "motion": "^12.0.6",
-    "next": "^14.2.35",
-    "next-auth": "^5.0.0-beta.25",
-    "next-video": "^2.0.0",
-    "react": "^18",
-    "react-dom": "^18",
-    "react-use-measure": "^2.1.1"
-  },
-  "devDependencies": {
-    "@types/react": "19.2.7",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.23",
-    "postcss": "^8",
-    "prettier": "^3.5.3",
-    "prettier-plugin-tailwindcss": "^0.6.11",
-    "tailwindcss": "^3.4.1",
-    "typescript": "5.9.3"
-=======
     "lint": "eslint"
   },
   "dependencies": {
@@ -73,7 +38,6 @@
     "prettier-plugin-tailwindcss": "^0.7.2",
     "tailwindcss": "^4",
     "typescript": "^5"
->>>>>>> cf75637c9a6ce51d2b4e45de34f3d20bd8a307ef
   },
   "prettier": {
     "plugins": [

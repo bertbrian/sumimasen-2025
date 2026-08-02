@@ -19,9 +19,10 @@ export default function Page() {
               About Us
             </h3>
             <p className="w-full text-center text-lg leading-relaxed lg:w-full lg:px-0 lg:text-justify lg:text-xl">
-              <b>PT SUMIMASEN TETRAJAYA INDONESIA</b> is a importer and
-              distributor of high-quality condoms dedicated to provide
-              individuals with reliable protection and peace of mind.
+              <b>PT SUMIMASEN TETRAJAYA INDONESIA</b> is a premier importer and
+              distributor of high-quality condoms. We are dedicated to providing
+              individuals and partners across Indonesia with reliable
+              protection, safety, and ultimate peace of mind.
             </p>
           </div>
           <div className="size-1/2 h-full lg:size-1/4">
@@ -55,17 +56,11 @@ export default function Page() {
               Mission
             </h3>
             <p className="w-full px-4 text-center text-lg lg:m-0 lg:w-full lg:px-0 lg:text-justify lg:text-xl lg:leading-normal">
-              to empower individuals to make informed choices about their sexual
-              health by offering a wide range of high-quality condoms that are
-              effective, comfortable, and affordable. We believe that everyone
-              deserves access to reliable protection to enjoy healthy and
-              fulfilling relationships. <br /> we prioritize quality and safety
-              in all our products. Our condoms undergo rigorous testing to meet
-              international standards for strength, durability, and
-              effectiveness. We use premium materials and advanced manufacturing
-              processes to ensure that each condom provides reliable protection
-              against sexually transmitted infections and unintended
-              pregnancies.
+              Our mission is to empower individuals to take control of their
+              sexual health by providing a wide selection of top-tier condoms
+              that are highly effective, comfortable, and affordable. We firmly
+              believe that everyone deserves access to dependable protection to
+              enjoy safe, healthy, and fulfilling relationships.
             </p>
           </div>
         </div>

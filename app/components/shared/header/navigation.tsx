@@ -24,10 +24,10 @@ const navLinks = [
     name: "Certification",
     href: "/certification",
   },
-  {
-    name: "Fun walk",
-    href: "/funwalk",
-  },
+  // {
+  //   name: "Fun walk",
+  //   href: "/funwalk",
+  // },
 ];
 
 export default async function Navigation() {

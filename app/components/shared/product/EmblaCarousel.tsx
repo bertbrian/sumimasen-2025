@@ -27,7 +27,7 @@ export default function EmblaCarousel() {
     <div id="products" className="embla py-6">
       <div className="embla__viewport mx-auto max-w-sm" ref={emblaRef}>
         <div className="embla__container h-full select-none">
-          <div className="embla__slide -z-10 cursor-pointer">
+          {/* <div className="embla__slide -z-10 cursor-pointer">
             <Modal variant="ultrasafe">
               <Image
                 unoptimized
@@ -39,7 +39,7 @@ export default function EmblaCarousel() {
                 className="scale-125"
               />
             </Modal>
-          </div>
+          </div> */}
           <div className="embla__slide cursor-pointer">
             <Modal variant="ultrathin">
               <Image
@@ -54,7 +54,7 @@ export default function EmblaCarousel() {
             </Modal>
           </div>
 
-          <div className="embla__slide cursor-pointer">
+          {/* <div className="embla__slide cursor-pointer">
             <Modal variant="delay">
               <Image
                 unoptimized
@@ -92,7 +92,7 @@ export default function EmblaCarousel() {
                 className="h-full"
               />
             </Modal>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>
