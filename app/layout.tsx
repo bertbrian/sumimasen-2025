@@ -16,6 +16,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
+  // Makes app/opengraph-image.jpg resolve to an absolute URL.
+  metadataBase: new URL("https://www.sumimasen.id"),
   title: {
     template: "%s | Sumimasen Tetrajaya Indonesia",
     default: "Sumimasen Tetrajaya Indonesia | Official Website",

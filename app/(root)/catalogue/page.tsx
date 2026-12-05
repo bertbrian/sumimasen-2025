@@ -14,7 +14,7 @@ export default function Page() {
       <h3 className="pb-6 text-center text-4xl font-semibold lg:text-6xl">
         Catalogue
       </h3>
-      <div className="flex justify-center pb-10 lg:pb-16">
+      <div className="flex flex-col items-center gap-3 px-4 pb-8 lg:pb-16">
         <a
           href={PDF}
           download
@@ -22,19 +22,24 @@ export default function Page() {
         >
           Download Katalog (PDF)
         </a>
+        <p className="text-sm text-white/60 md:hidden">
+          Ketuk halaman untuk memperbesar
+        </p>
       </div>
-      <div className="mx-auto flex max-w-3xl flex-col gap-6 px-4 pb-14 lg:gap-10 lg:pb-32">
+      <div className="mx-auto flex max-w-3xl flex-col gap-3 pb-14 sm:gap-6 sm:px-4 lg:gap-10 lg:pb-32">
         {PAGES.map((src, i) => (
-          <Image
-            key={src}
-            src={src}
-            alt={`Katalog Distributor Sumimasen halaman ${i + 1}`}
-            width={1200}
-            height={1697}
-            priority={i === 0}
-            sizes="(max-width: 768px) 100vw, 768px"
-            className="h-auto w-full rounded-xl shadow-2xl shadow-violet-950/60 ring-1 ring-white/10"
-          />
+          // Full-size image in a new tab lets phones pinch-zoom the small catalogue text.
+          <a key={src} href={src} target="_blank" rel="noopener noreferrer">
+            <Image
+              src={src}
+              alt={`Katalog Distributor Sumimasen halaman ${i + 1}`}
+              width={1200}
+              height={1697}
+              priority={i === 0}
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="h-auto w-full shadow-2xl shadow-violet-950/60 sm:rounded-xl sm:ring-1 sm:ring-white/10"
+            />
+          </a>
         ))}
       </div>
     </section>
