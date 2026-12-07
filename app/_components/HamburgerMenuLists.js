@@ -19,10 +19,6 @@ export default function HamburgerMenuLists({ toggled, toggle, onclicklink }) {
       href: "/aboutus",
     },
     {
-      name: "Certification",
-      href: "/certification",
-    },
-    {
       name: "Fun walk",
       href: "/funwalk",
     },

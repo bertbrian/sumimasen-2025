@@ -1,74 +1,55 @@
-import type { Metadata } from "next";
-import { Montserrat, Geist } from "next/font/google";
-import "./globals.css";
-import WhatsAppSide from "@/app/components/ui/WhatsappSide";
-import Footer from "./components/shared/footer";
-import Header from "./components/shared/header";
-import FirstPopUp from "./components/FirstPopup";
-import { cn } from "@/lib/utils";
-
-const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-montserrat",
-});
+import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
   // Makes app/opengraph-image.jpg resolve to an absolute URL.
   metadataBase: new URL("https://www.sumimasen.id"),
   title: {
-    template: "%s | Sumimasen Tetrajaya Indonesia",
-    default: "Sumimasen Tetrajaya Indonesia | Official Website",
+    template: "%s | SUMIMASEN",
+    default: "SUMIMASEN: latex condoms with personality, from Jakarta",
   },
   description:
-    "PT Sumimasen Tetrajaya Indonesia is a trusted distributor of ISO & AKL certified health protection. Dedicated to quality and safety. #BeSafeorBeSorry",
+    "Five SUMIMASEN latex condoms, from 0.03 mm Ultra Thin to 0.08 mm Ultra Safe. Registered with the Indonesian Ministry of Health, made in an ISO 13485 factory.",
   keywords: [
     "Sumimasen",
     "Sumimasen Tetrajaya Indonesia",
-    "Health Protection",
     "Condoms Indonesia",
-    "Safety",
-    "AKL Certified",
-    "Condom",
     "Kondom",
+    "Ultra Thin condom",
+    "AKL",
   ],
   openGraph: {
-    title: "Sumimasen Tetrajaya Indonesia",
+    title: "SUMIMASEN: protection, with personality",
     description:
-      "Your trusted partner for high-quality, certified health protection products.",
+      "Five latex condoms from Jakarta: Ultra Thin, Cool, Dotted, Delay and Ultra Safe.",
     url: "https://www.sumimasen.id",
-    siteName: "Sumimasen",
-    locale: "id_ID",
+    siteName: "SUMIMASEN",
+    locale: "en_US",
     type: "website",
   },
+  twitter: { card: "summary_large_image" },
+  other: { "site-kind": "other", "page-type": "product" },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#050609",
+  viewportFit: "cover",
+};
+
+// Bare shell: the (site) group loads the showcase kit, the (root) group the legacy Tailwind UI.
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
       lang="en"
-      className={cn(
-        "antialiased",
-        montserrat.variable,
-        "font-sans",
-        geist.variable,
-      )}
+      data-type="product"
+      data-radius="soft"
+      data-buttons="block"
+      data-motion=""
+      // the kit's head scripts add m-enter and mo-js classes before React hydrates
+      suppressHydrationWarning
     >
-      <body className="grid min-h-screen grid-rows-[auto_1fr_auto] overflow-x-hidden font-sans antialiased">
-        <Header />
-        <main>
-          {/* <FirstPopUp /> */}
-          {children}
-        </main>
-        <Footer />
-        <WhatsAppSide />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

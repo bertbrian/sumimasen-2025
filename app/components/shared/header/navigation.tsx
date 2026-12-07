@@ -20,10 +20,6 @@ const navLinks = [
     name: "About us",
     href: "/aboutus",
   },
-  {
-    name: "Certification",
-    href: "/certification",
-  },
   // {
   //   name: "Fun walk",
   //   href: "/funwalk",
@@ -74,14 +70,6 @@ export default async function Navigation() {
             >
               <Button asChild variant="ghost">
                 <Link href="aboutus">About Us</Link>
-              </Button>
-            </SheetClose>
-            <SheetClose
-              asChild
-              className="py-8 text-[1rem] hover:text-purple-600"
-            >
-              <Button asChild variant="ghost">
-                <Link href="certification">Certification</Link>
               </Button>
             </SheetClose>
             <SheetClose
