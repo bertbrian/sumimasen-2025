@@ -17,16 +17,14 @@ export default function SiteFooter() {
             <h2 id="close-h">Five condoms, one for every night</h2>
             <p>Ultra Thin, Cool, Dotted, Delay and Ultra Safe, three in every box.</p>
           </div>
-          <a className="btn btn--primary btn--xl btn--wide" href="/#products">Explore our products{arrow}</a>
+          <a className="btn btn--primary btn--xl" href="/products">Explore our products{arrow}</a>
         </div>
         <div className="closing__links">
           <div className="grid">
             <div className="span-4 stack-4">
               <a className="nav__logo" href="/" aria-label="SUMIMASEN home">
                 <img className="logo-neon logo-neon--foot" src="/brand/logo-neon.png" alt="SUMIMASEN すみません" width="960" height="277" loading="lazy" />
-              </a>
-              <p className="footer__lede">PT Sumimasen Tetrajaya Indonesia imports and distributes SUMIMASEN latex condoms from Jakarta.</p>
-            </div>
+              </a>            </div>
             <div className="span-2 footer__col">
               <h3>Products</h3>
               <ul>{PRODUCTS.map((p) => <li key={p.slug}><a href={`/products/${p.slug}`}>{p.name}</a></li>)}</ul>

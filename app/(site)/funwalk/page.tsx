@@ -26,7 +26,7 @@ export default function FunWalk() {
               </div>
               <div className="btn-row">
                 <a className="btn btn--primary" href="#photos">See the photographs</a>
-                <a className="btn btn--secondary" href="/#products">Explore our products</a>
+                <a className="btn btn--secondary" href="/products">Explore our products</a>
               </div>
             </div>
             <div className="hero__stage">
@@ -36,7 +36,7 @@ export default function FunWalk() {
         </div>
       </section>
 
-      <section className="section g2" id="photos" aria-labelledby="photos-h">
+      <section className="section" id="photos" aria-labelledby="photos-h">
         <div className="wrap">
           <div className="section-head">
             <h2 id="photos-h">Eleven sets of photographs from the day</h2>

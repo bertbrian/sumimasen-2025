@@ -6,7 +6,7 @@ const chev = (
   </svg>
 );
 
-// nav-split: four words left, the neon logo on the centre line, the one action right.
+// nav-split: five links left, the neon logo on the centre line, the one action right.
 // Plain <a> links: every page is a full load, so the kit's scripts start fresh on each.
 export default function SiteNav() {
   const [first, ...rest] = PRODUCTS;
@@ -21,7 +21,7 @@ export default function SiteNav() {
         <nav className="nav__links" aria-label="Main">
           <div className="nav__item"><a className="nav__link" href="/">Home</a></div>
           <div className="nav__item">
-            <a className="nav__link" href="/#products">Our Products {chev}</a>
+            <a className="nav__link" href="/products">Our Products {chev}</a>
             <div className="nav__menu">
               <div className="wrap grid">
                 <div className="menu-col span-4">
@@ -32,6 +32,7 @@ export default function SiteNav() {
                       <span>{p.category}, {p.thickness}</span>
                     </a>
                   ))}
+                  <a href="/products">All products<span>See all five side by side</span></a>
                 </div>
                 {[first, last].map((p) => (
                   <a key={p.slug} className="menu-card span-4" href={`/products/${p.slug}`}>
@@ -43,6 +44,7 @@ export default function SiteNav() {
               </div>
             </div>
           </div>
+          <div className="nav__item"><a className="nav__link" href="/funwalk">Fun Walk</a></div>
           <div className="nav__item"><a className="nav__link" href="/#about">About Us</a></div>
           <div className="nav__item"><a className="nav__link" href="/#contact">Contact</a></div>
         </nav>

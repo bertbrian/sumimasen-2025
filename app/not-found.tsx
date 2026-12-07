@@ -13,7 +13,7 @@ export default function NotFound() {
             <h1 id="nf-h">Sumimasen, this page does not exist</h1>
             <p className="t-lead">The link may be old. The five condoms are one click away.</p>
             <div className="btn-row">
-              <a className="btn btn--primary" href="/#products">Explore our products</a>
+              <a className="btn btn--primary" href="/products">Explore our products</a>
               <a className="btn btn--secondary" href="/">Go to the home page</a>
             </div>
           </div>

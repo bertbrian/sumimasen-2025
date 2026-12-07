@@ -33,7 +33,7 @@ export default async function ProductPage({ params }: Props) {
         <div className="wrap">
           <div className="hero-text grid hero-split">
             <div className="hero-copy span-6">
-              <p className="hero-notice"><a className="link link--back" href="/#products">All five condoms</a></p>
+              <p className="hero-notice"><a className="link link--back" href="/products">All five condoms</a></p>
               <h1 id="hero-h">SUMIMASEN {p.name}</h1>
               <p className="t-lead">{p.description}</p>
               <div className="buy">

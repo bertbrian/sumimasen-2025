@@ -14,7 +14,7 @@
 /* the logo: the client's neon artwork, its glow breathing like a sign */
 .logo-neon { display: block; height: auto; max-width: 100%; }
 .logo-neon--nav { width: 132px; }
-.logo-neon--foot { width: 220px; }
+.closing__links .nav__logo img.logo-neon--foot { width: 245px; height: auto; }  /* beats the kit's .nav__logo img { height: 24px } */
 .logo-neon--hero { width: clamp(200px, 27vw, 400px); }
 @media (prefers-reduced-motion: no-preference) {
   .logo-neon--hero, .logo-neon--nav { animation: neon-breathe 5.5s ease-in-out infinite; }
@@ -120,6 +120,9 @@
 
 /* gallery and catalogue: plain lists on the grid */
 .gallery, .catalogue-pages { list-style: none; padding: 0; margin: 0; row-gap: var(--s-5); }
+/* a long photo list fits no fixed count of screens: its section grows with it instead of running over the footer */
+main > .section:has(> .wrap > :is(.gallery, .catalogue-pages)) { height: auto; min-height: 100svh; }
+main > .section:has(> .wrap > :is(.gallery, .catalogue-pages)) > .wrap { height: auto; }
 .catalogue-cover .frame__img { object-fit: contain; }
 @media (max-width: 767px) {
   .gallery > li, .catalogue-pages > li { grid-column: span 6; }
@@ -146,6 +149,8 @@ main > [data-moment="photo-chapters"]:not(.is-live) .mo-ph__pic > img { max-heig
 
 /* a phone under 480: the nav keeps the logo and the menu; the distributor button lives in the sheet and the hero */
 @media (max-width: 359px) { .nav.nav--split:not(.is-open) .nav__actions { display: none; } }
+/* a small laptop: five words reach the logo, so Home steps out (the logo already goes home) */
+@media (min-width: 1024px) and (max-width: 1279px) { .nav--split .nav__links > .nav__item:first-child { display: none; } }
 
 /* product page: the three marketplaces, one equal button each */
 .buy { display: grid; gap: var(--s-3); }
@@ -185,3 +190,9 @@ main > [data-moment="photo-chapters"]:not(.is-live) .mo-ph__pic > img { max-heig
 @media (max-width: 1023px) { .contact-card { margin-top: var(--s-6); } }
 @media (max-width: 639px) { .contact-card { padding: var(--s-5); margin-top: var(--s-5); } .contact-card__actions .btn { width: 100%; } }
 
+
+/* the closing footer: on a short screen its close and columns do not fit one screen, so it grows
+   instead of squashing the button (the kit's fixed height pressed it to 34px) */
+footer.closing { height: auto; min-height: 100svh; }
+footer.closing > .wrap { height: auto; }
+.closing__cta > .btn { flex: none; }
